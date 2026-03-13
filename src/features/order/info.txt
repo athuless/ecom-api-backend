@@ -1,0 +1,8 @@
+place order
+
+1.Get the cartitems of user and calcultate the toal amount 
+2.Create a record for order
+3 Reduce the stock (product quantity)  
+4.clear the cart
+
+5

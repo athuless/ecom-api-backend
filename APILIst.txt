@@ -1,0 +1,61 @@
+ProductController
+Get Products - Done.
+Add a product - Done.
+Get one product - Done.
+Filter Product - Done.
+Rate product. - Done.
+Add items to Cart - Done.
+Get items of cart - Done.
+Remove items from cart. - Done.
+
+UserController
+Signup - Email, Name, Password, TypeOfUser(customer, seller) - Done.
+Signin - (Email, Password) - Done.
+
+
+
+Folder Structure
+Route configuration
+Creating API
+Different API method
+Middleware
+Route parameter
+Query parameter
+Testing api using postman
+Securing api using jwt token
+Documneting Api using swagger
+Documenting API using swagger
+Cors
+LOgging
+Error Handling
+
+
+
+Find average rating of a product
+
+
+db.products.aggregate([
+    //1.create document for ratings
+    {
+        $unwind:"$ratings"
+    },
+    // 2/ Group ratings per product and get average
+    {
+        $group:{
+            _id:"$name",
+            averageRating:{$avg:"$ratings.rating"}
+        }
+    }
+])
+
+
+//another wat
+db.products.aggregate([
+    //1.project name of product and countof rating
+    {
+        $project:{name:1, countOfRating:{
+            $cond:{$if:{$isArray:"ratings"},
+            then:{$size:"$ratings"},else:0}
+        }}
+    }
+])

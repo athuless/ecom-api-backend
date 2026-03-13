@@ -1,0 +1,401 @@
+{"level":"info","message":"/api/users - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/user - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api//signIN - {} ","service":"request-loggin"}
+{"level":"info","message":"/api//signIn - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/signIn - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/signIn - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/signIn - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems?productID=2&quantity=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/?productID=2&quantity=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems?productID=2&quantity=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/?productID=2&quantity=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/product/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/10/?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=10&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=111&userID=51&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=111&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=1&userID=1&rating=5 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/posts/signup - {\"email\":\"seller@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller2@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller42@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 43User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller422@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller 2143User\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"seller007@ecom.com\",\"password\":\"Password1\",\"name\":\"Seller hased\",\"type\":\"seller\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000&minPrice=15000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000&minPrice=1 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?userID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?userID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?userID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?userID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844e05f1a7bbea64a55437&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844d25f1a7bbea64a55435&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844d25f1a7bbea64a55435&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844d25f1a7bbea64a55435&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844d25f1a7bbea64a55435&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate?productID=69844d25f1a7bbea64a55435&rating=4 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"6985840aa328814b9f3925e1\",\"rating\":\"3.2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"6985840aa328814b9f3925e1\",\"rating\":\"3.2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"3.2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"3.2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"3.2222\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"3.2222\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"3.22228\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"444.22228\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"444.22228\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"444.22228\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"444.22228\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"444.22228\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1581f8214c82a6091d5f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698c1590f8214c82a6091d60 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":2} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":5} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":5} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/698583fda328814b9f3925e0 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/698d626ce3c958762123af9f - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000&minPrice=1 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?maxPrice=20000&minPrice=1 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {} ","service":"request-loggin"}
+{"level":"info","message":"/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698d6254e3c958762123af9e\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698d6254e3c958762123af9e\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productId\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productId\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productId\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productId\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productId\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productId\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/ - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":190} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583fda328814b9f3925e0\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/cartItems - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/ - {\"productID\":\"698583aaa328814b9f3925df\",\"quantity\":100} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=20000&minPrice=1 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat1&minPrice=2000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=2 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=20000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=[%22cat1%22,%22cat2%22]&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=200000000 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/filter?category=cat2&minPrice=20 - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/averagePrice - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/averagePrice - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"4342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"4111342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"4111342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583fda328814b9f3925e0\",\"rating\":\"411121342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"698583aaa328814b9f3925df\",\"rating\":\"411121342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"69856ee206c28858093ecb6a\",\"rating\":\"411121342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/orders - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"jony boy\",\"email\":\"jonyboy@ecom.com\",\"password\":\"Password1\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/resetPassword - {\"newPassword\":\"Password2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/resetPassword - {\"newPassword\":\"Password2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/resetPassword - {\"newPassword\":\"Password2\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"jony boy\",\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"jony boy\",\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"jony boy\",\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"jony boy\",\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"jony boy\",\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"email\":\"jonyboy2@ecom.com\",\"password\":\"Pass\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products?name=Iphone&desc%20=nothing%20mubi&price=1231&imageUrl=adfadf& - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products?name=Iphone&desc%20=nothing%20mubi&price=1231&imageUrl=adfadf& - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products?name=Iphone&desc%20=nothing%20mubi&price=1231&imageUrl=adfadf& - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products?name=Iphone&desc%20=nothing%20mubi&price=1231&imageUrl=adfadf& - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"6996dcebe58542be7b6d3e1a\",\"rating\":\"411121342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"6996dcebe58542be7b6d3e1a\",\"rating\":\"411121342\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"6996dcebe58542be7b6d3e1a\",\"rating\":\"442\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products/rate - {\"productID\":\"6996dcebe58542be7b6d3e1a\",\"rating\":\"442\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/products - {\"name\":\"Amazon kindle\",\"price\":121,\"description\":\"Ebook\",\"categories\":\"6997412df67a076c5478202d,6997412df67a076c5478202f\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes/ - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {\"type\":\"Product\",\"id\":\"69983b9761e99bffa86b1a44\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/likes?id=69983b9761e99bffa86b1a44&type=Product - {} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"Bruce Wayne\",\"email\":\"brucewayne@example.com\",\"password\":\"Batman@123\",\"type\":\"Customer\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"Bruce Wayne\",\"email\":\"brucewayne@example.com\",\"password\":\"Batman@123\",\"type\":\"Customer\"} ","service":"request-loggin"}
+{"level":"info","message":"/api/users/signup - {\"name\":\"Bruce Wayne\",\"email\":\"brucewayne@example.com\",\"password\":\"Batman@12456\",\"type\":\"Customer\"} ","service":"request-loggin"}
